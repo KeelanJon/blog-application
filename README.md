@@ -32,8 +32,13 @@ Email: info@keelsdesign.co.uk
 
 ## Project Structure
 
-- `frontend/` – Next.js app
-- `backend/` – Express.js server
+blog-application/
+├── backend/ # Express.js backend server
+├── frontend/ # Next.js frontend application
+├── .gitignore # Git ignore rules
+├── package.json # Root package.json (scripts & setup)
+├── README.md # Project documentation
+└── setup.js # Automated setup script
 
 ## Quick Start
 
@@ -46,7 +51,7 @@ Email: info@keelsdesign.co.uk
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone <https://github.com/KeelanJon/blog-application.git>
 cd blog-application
 
 # Run the automated setup script
